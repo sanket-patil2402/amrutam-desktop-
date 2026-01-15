@@ -1,0 +1,71 @@
+.footer {
+    background-color: #DDE8E0;
+    color: #333;
+    padding: 60px 20px;
+    font-size: 0.9rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-col h3 {
+    color: #3A643B;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.footer-col p,
+.footer-col li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.footer-col ul {
+    padding: 0;
+}
+
+.footer-col li a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.newsletter .subscribe-form {
+    display: flex;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    background: white;
+}
+
+.newsletter button {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    font-weight: bold;
+}
